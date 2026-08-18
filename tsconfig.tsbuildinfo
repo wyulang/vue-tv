@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/module.ts","./src/router.ts","./src/store/index.ts","./src/store/webapi.ts","./src/app.vue","./src/page/index.vue"],"errors":true,"version":"6.0.3"}
